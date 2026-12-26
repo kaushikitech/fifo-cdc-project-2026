@@ -1,0 +1,37 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.1 (win64) Build 6140274 Thu May 22 00:12:29 MDT 2025
+| Date         : Thu Dec 24 22:30:37 2026
+| Host         : Kaushiki running 64-bit major release  (build 9200)
+| Command      : report_cdc -details -file {C:/Users/BIT PATNA/Documents/async_FIFO_CDC/Async_FIFO_CDC/reports/final_cdc_review.rpt}
+| Design       : async_fifo
+| Device       : 7a35t-cpg236
+| Speed File   : -1  PRODUCTION 1.23 2018-06-13
+| Design State : Routed
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+CDC Report
+
+ID     Severity  Count  Description
+-----  --------  -----  ----------------------------------------------
+CDC-3  Info          2  1-bit synchronized with ASYNC_REG property
+CDC-6  Warning       2  Multi-bit synchronized with ASYNC_REG property
+
+Source Clock: wr_clk
+Destination Clock: rd_clk
+CDC Type: No Common Primary Clock
+
+Row  ID     Severity  Description                                     Depth  Exception            Source (From)           Destination (To)
+---  -----  --------  ----------------------------------------------  -----  -------------------  ----------------------  -----------------------------------------
+  1  CDC-6  Warning   Multi-bit synchronized with ASYNC_REG property      2  Asynch Clock Groups  wr_ptr_gray_reg[3:0]/C  sync_write_pointer/sync_stage1_reg[3:0]/D
+  2  CDC-3  Info      1-bit synchronized with ASYNC_REG property          2  Asynch Clock Groups  wr_ptr_bin_reg[4]/C     sync_write_pointer/sync_stage1_reg[4]/D
+
+Source Clock: rd_clk
+Destination Clock: wr_clk
+CDC Type: No Common Primary Clock
+
+Row  ID     Severity  Description                                     Depth  Exception            Source (From)           Destination (To)
+---  -----  --------  ----------------------------------------------  -----  -------------------  ----------------------  ----------------------------------------
+  1  CDC-6  Warning   Multi-bit synchronized with ASYNC_REG property      2  Asynch Clock Groups  rd_ptr_gray_reg[3:0]/C  sync_read_pointer/sync_stage1_reg[3:0]/D
+  2  CDC-3  Info      1-bit synchronized with ASYNC_REG property          2  Asynch Clock Groups  rd_ptr_bin_reg[4]/C     sync_read_pointer/sync_stage1_reg[4]/D
+
